@@ -1,5 +1,7 @@
 # AI-Generated Blog Posts with Images
 
+**Live demo:** https://elsayedelmandoh-ai-generated-blog-generator.hf.space
+
 Developed a Streamlit app generates a blog post using AI models from Hugging Face. Users input a blog title, and the app creates an Introduction, Body, and Conclusion based on that title. It uses a text generation model to create the content and an image generation model to create the images.
 
 ## Table of Contents
